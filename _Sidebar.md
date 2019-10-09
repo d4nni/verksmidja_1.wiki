@@ -1,2 +1,2 @@
-1. [Heim](https://github.com/d4nni/verksmidja_1/wiki)
+*#  [Heim](https://github.com/d4nni/verksmidja_1/wiki)
 * [Verkefni 3.1 Arduino case](https://github.com/d4nni/verksmidja_1/wiki/Verkefni-3.1-Arduino-hulstur)
