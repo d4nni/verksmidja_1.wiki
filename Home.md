@@ -1,1 +1,1 @@
-Welcome to the verksmidja_1 wiki!
+Verksmiðja 1 Wiki
