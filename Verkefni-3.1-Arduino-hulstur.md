@@ -4,4 +4,4 @@
 * Til þess að hanna þetta hulstur var notast við netforritið [Tinkercad](https://www.tinkercad.com), og var það gert í 3D hluta forritsins. Hulstrið var samsett úr venjulegri gerð kassa (Basic Shapes / Box), og voru partarnir teygðir fram og til baka til þess að finna út réttar stærðir og fleira.
 * Gert var hulstur sem Arduino passar í og er ætlast til að festa litlu tölvuna með skrúfum við botn hulstursins, þar sem hún býður upp á það með holum á fjórum stöðum tækisins. Ákveðið var að gera rennilok sem hægt væri að renna á og taka úr þegar manni sýndist. 
 * [3D hönnun í Tinkercad](https://www.tinkercad.com/things/fDe2XUprunD-arduino-case-10)
-![](lengths_ArduinoCase.PNG)
+![](C:\Users\danni\OneDrive\Pictures\Screenshots/lengths_ArduinoCase.PNG)
