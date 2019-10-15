@@ -2,4 +2,5 @@
 * Hulstrið var hannað til þess að vernda aflgjafann Arduino Uno og var líka haft í huga með hönnuninni að aðgengi að öllu á Arduino tölvunni væri mögulegt þrátt fyrir að hún væri sett í hulstur.
 * Helsta sem þurfti að leysa úr var að hanna hulstur sem væri bæði hentugt og þægilegt, og ekki færi mikið fyrir því á hvaða geymslustað sem það kynni að vera geymt á.
 * Til þess að hanna þetta hulstur var notast við netforritið [Tinkercad](https://www.tinkercad.com), og var það gert í 3D hluta forritsins. Hulstrið var samsett úr venjulegri gerð kassa (Basic Shapes / Box), og voru partarnir teygðir fram og til baka til þess að finna út réttar stærðir og fleira.
+* Gert var hulstur sem Arduino passar í og er ætlast til að festa tölvuna með skrúfum við botn hulstursins, þar sem hún býður upp á það með litlum holum á fjórum stöðum tækisins. Ákveðið var að gera rennilok sem er hægt að renna á og taka úr þegar manni sýnist.
 * [3D hönnun í Tinkercad](https://www.tinkercad.com/things/fDe2XUprunD-arduino-case-10)
