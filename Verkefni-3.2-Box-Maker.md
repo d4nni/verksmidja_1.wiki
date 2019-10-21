@@ -1,1 +1,1 @@
-![](https://github.com/d4nni/Myndir/blob/master/boxmaker_DanielThor.pdf)skýrsla
+![mynd](https://github.com/d4nni/Myndir/blob/master/boxmaker_DanielThor.pdf)skýrsla
