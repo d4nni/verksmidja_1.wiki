@@ -6,7 +6,9 @@
 * Hulstrið var sett saman úr mörgum kubbum og voru þeir svo allir "grúppaðir" saman í lokin til þess að hulstrið væri í einni heild.
 * [3D hönnun í Tinkercad](https://www.tinkercad.com/things/fDe2XUprunD-arduino-case-10)
 * [3D hönnun fyrir niðurhal](https://github.com/d4nni/verksmidja_1/blob/master/Arduino%20case%201.0.stl)
-![Mynd](https://github.com/d4nni/Myndir/blob/master/lengths_ArduinoCase.PNG)![Mynd](https://github.com/d4nni/Myndir/blob/master/lengths_ArduinoCaseSlidedoor.PNG)
+![Mynd](https://github.com/d4nni/Myndir/blob/master/lengths_ArduinoCase.PNG)
+Lokaafurð 
+![Mynd](https://github.com/d4nni/Myndir/blob/master/lengths_ArduinoCaseSlidedoor.PNG)
  *myndirnar eru mældar í millimetrum 
 * Gott er að nota þær mælieiningar sem eru á myndunum þar sem að þær eru mikilvægar í því að búa hulstrið til
 ![Mynd](https://github.com/d4nni/Myndir/blob/master/20191106_155800.jpg)
