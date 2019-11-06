@@ -9,3 +9,4 @@
 ![Mynd](https://github.com/d4nni/Myndir/blob/master/lengths_ArduinoCase.PNG)![Mynd](https://github.com/d4nni/Myndir/blob/master/lengths_ArduinoCaseSlidedoor.PNG)
  *myndirnar eru mældar í millimetrum 
 * Gott er að nota þær mælieiningar sem eru á myndunum þar sem að þær eru mikilvægar í því að búa hulstrið til
+![Mynd](https://github.com/d4nni/Myndir/blob/master/20191106_155800.jpg)
