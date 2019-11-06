@@ -12,3 +12,4 @@
 * Gott er að nota þær mælieiningar sem eru á myndunum þar sem að þær eru mikilvægar í því að búa hulstrið til
 ## Lokaafurð
 ![Mynd](https://github.com/d4nni/Myndir/blob/master/20191106_155800.jpg)
+* Boxið sjálft kom ansi vel út og eins og var búist við nema hvað að ekki var alveg gert nógu vel ráð fyrir hvernig rennilokið ætti að virka og ætti að skoða það betur áður en boxið er prentað ef að á að nota þessa teikningu.
