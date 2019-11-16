@@ -10,4 +10,5 @@
 * [Tengill á Kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/Pushbutton_code.ino)
 ### 5.2
 * [Verkefni 5.2 Youtube](https://www.youtube.com/watch?v=xR86AOw15xc&list=PLQUuyn9AOppHpBjzU6sFl4mPP_NPw6vlJ&index=2)
+* [Tengill á Kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/PotentioMeter_code.ino)
         
