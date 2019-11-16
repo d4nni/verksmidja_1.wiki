@@ -8,5 +8,5 @@
        else
        DigitalWrite(13, HIGH);
 ### 5.2
-*
+* [Verkefni 5.2 Youtube](https://www.youtube.com/watch?v=xR86AOw15xc&list=PLQUuyn9AOppHpBjzU6sFl4mPP_NPw6vlJ&index=2)
         
