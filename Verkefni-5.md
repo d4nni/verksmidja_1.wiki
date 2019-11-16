@@ -10,5 +10,7 @@
 * [Tengill á Kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/Pushbutton_code.ino)
 ### 5.2
 * [Verkefni 5.2 Youtube](https://www.youtube.com/watch?v=xR86AOw15xc&list=PLQUuyn9AOppHpBjzU6sFl4mPP_NPw6vlJ&index=2)
+* i. ADC eða analog to digital converter breytir analog straum á milli 0V - 5V yfir í bil talna milli 0-1023.
+* ii. Ef að maður tengir digital skynjara við analog pinna gerist ekkert sérstakt af því að það breytist yfir í digital tengingu vegna ADC.
 * [Tengill á Kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/PotentioMeter_code.ino)
         
