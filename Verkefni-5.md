@@ -1,3 +1,12 @@
 # Verkefni 5
 ### 5.1
 * [Verkefni 5.1 Youtube](https://www.youtube.com/watch?v=mCBXpCPsNA8)
+* i. Ef að viðnám væri sett í 5V í staðinn fyrir Ground myndi rafrásin ekki virka og ljós myndi ekki koma vegna þess að viðnámið er tengt við neikvæðan enda perunnar og þarf því að fá neikvæðan straum.
+* ii. Ef pinni 2 væri ekki tengdur við jörð myndi hann ekki geta verið tengdur við 5V með engu viðnámi eins og hann þarf að gera til þess að koma rafmagninu í LED peruna.
+* iii. If buttonState == HIGH
+       DigitalWrite(13, LOW);
+       else
+       DigitalWrite(13, HIGH);
+### 5.2
+*
+        
