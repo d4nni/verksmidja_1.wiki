@@ -13,4 +13,7 @@
 * i. ADC eða analog to digital converter breytir analog straum á milli 0V - 5V yfir í bil talna milli 0-1023.
 * ii. Ef að maður tengir digital skynjara við analog pinna gerist ekkert sérstakt af því að það breytist yfir í digital tengingu vegna ADC.
 * [Tengill á Kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/PotentioMeter_code.ino)
+### 5.3
+* i. Baud stendur fyrir bits per second og ef að tölunni er breytt úr 9600 í Serial.begin línunni, hún t.d. hækkuð, þá ferðast bitarnir hraðar.
+
         
