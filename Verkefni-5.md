@@ -18,5 +18,7 @@
 * i. Baud stendur fyrir bits per second og ef að tölunni er breytt úr 9600 í Serial.begin línunni, hún t.d. hækkuð, þá ferðast bitarnir hraðar.
 * [Tengill á kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/Serial_Monitor.ino)
 ### 5.4
+* i. analogWrite tekur inn tvo hluti og það þarf að vera á milli 0-255. map fallið tekur inn 5 hluti og metur það gildin í sensorValue og margfaldar það þannig að 0-1023 verði 0-255. analogWrite þarf að vera á bilinu 0 til 255 svo að það geti skrifað.
+*
 
         
