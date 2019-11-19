@@ -14,7 +14,7 @@
 * ii. Ef að maður tengir digital skynjara við analog pinna gerist ekkert sérstakt af því að það breytist yfir í digital tengingu vegna ADC.
 * [Tengill á Kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/PotentioMeter_code.ino)
 ### 5.3
-* [Verkefni 5.3 Youtube]()
+* [Verkefni 5.3 Youtube](https://www.youtube.com/watch?v=umsV8cG4-OM&list=PLQUuyn9AOppHpBjzU6sFl4mPP_NPw6vlJ&index=4&t=0s)
 * i. Baud stendur fyrir bits per second og ef að tölunni er breytt úr 9600 í Serial.begin línunni, hún t.d. hækkuð, þá ferðast bitarnir hraðar.
 * [Tengill á kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/Serial_Monitor.ino)
 ### 5.4
