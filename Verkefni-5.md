@@ -22,5 +22,6 @@
 * i. analogWrite tekur inn tvo hluti og það þarf að vera á milli 0-255. map fallið tekur inn 5 hluti og metur það gildin í sensorValue og margfaldar það þannig að 0-1023 verði 0-255. analogWrite þarf að vera á bilinu 0 til 255 svo að það geti skrifað.
 * [Tengill á kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/PhotoResistor_code.ino)
 ### 5.5
-*
+* [Verkefni 5.5 Youtube]()
+* i.
         
