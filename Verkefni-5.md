@@ -31,4 +31,6 @@
 * i. rafþéttir eða capacitor er notaður til þess að mótorinn geti gengið snurðulaust, annars gengi hann ekki
 * ii. Servo mótorar eru þannig byggðir að þeir geta einungis færst á bilinu 0-180 gráður vegna þess að þeir eru ekki með meiri hreyfanleika.
 * [Tengill á kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/Project5_MoodCue_code.ino)
+### 5.7
+*
         
