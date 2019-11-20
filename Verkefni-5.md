@@ -23,5 +23,7 @@
 * [Tengill á kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/PhotoResistor_code.ino)
 ### 5.5
 * [Verkefni 5.5 Youtube]()
-* i.
+* i. Ef að maður ætlar að breyta kóðanum þannig að serial monitor sýni bara cm þá tekur maður bara inches út og þá koma bara cm.
+* ii. Timeout í fallinu er fyrir hvað púlsinn bíður í margar micro sek áður en hann fer af stað.
+* [Tengill á kóðaskrá]()
         
