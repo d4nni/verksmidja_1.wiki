@@ -26,4 +26,7 @@
 * i. Ef að maður ætlar að breyta kóðanum þannig að serial monitor sýni bara cm þá tekur maður bara inches út og þá koma bara cm.
 * ii. Timeout í fallinu er fyrir hvað púlsinn bíður í margar micro sek áður en hann fer af stað.
 * [Tengill á kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/Ultrasonic_Distance_Sensor_code.ino)
+### 5.6
+* i. rafþéttir eða capacitor er notaður til þess að mótorinn geti gengið snurðulaust, annars gengi hann ekki
+* ii. Servo mótorar eru þannig byggðir að þeir geta einungis færst á bilinu 0-180 gráður vegna þess að þeir eru ekki með meiri hreyfanleika.
         
