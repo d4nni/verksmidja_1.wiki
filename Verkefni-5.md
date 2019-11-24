@@ -32,7 +32,7 @@
 * ii. Servo mótorar eru þannig byggðir að þeir geta einungis færst á bilinu 0-180 gráður og þeir snúast ekki áfram og áfram heldur færast þeir á ákveðinn stað og halda sig þar.
 * [Tengill á kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/Project5_MoodCue_code.ino)
 ### 5.7
-* [Verkefni 5.7 Youtube]()
+* [Verkefni 5.7 Youtube](https://www.youtube.com/watch?v=78l7r7WRX7o)
 * i. Verkhlutfall eða duty cycle er mælieining í prósentum yfir hversu lengi merki í rafmagni er á eða on og af eða off. Það tengist tíðni eða frequency þannig að verkhlutfallið er með ákveðin "cycles", þar sem eitt "cycle" er frá því straumurinn er á og af. Hversu mörg svoleiðis "cycle" eru á einni sekúndu væri talað um það í (töluna) hertz á sek. 
 * ii. Tíðni eins og áður kom fram er hversu mörg "cycles" eða hertz eru á sekúndu.
 * [Tengill á kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/Light_Theremin_code.ino)      
