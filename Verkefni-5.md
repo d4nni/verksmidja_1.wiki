@@ -28,8 +28,8 @@
 * [Tengill á kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/Ultrasonic_Distance_Sensor_code.ino)
 ### 5.6
 * [Verkefni 5.6 Youtube](https://www.youtube.com/watch?v=SxLDuXVevww)
-* i. rafþéttir eða capacitor er notaður til þess að mótorinn geti gengið snurðulaust, annars gengi hann ekki
-* ii. Servo mótorar eru þannig byggðir að þeir geta einungis færst á bilinu 0-180 gráður vegna þess að þeir eru ekki með meiri hreyfanleika.
+* i. Rafþéttir eða capacitor er notaður til þess að rafrásin geti gengið í eitthvern tíma þótt hún missi tengingu við rafmagn. Rafþéttirinn hleður í sig rafmagni á meðan rásin er tengd og geymir það svo þar til það er notað í rafrásina. Það sem ber að varast þegar verið er að nota rafþéttir er að maður getur fengið straum frá honum ef maður fiktar of mikið í honum.
+* ii. Servo mótorar eru þannig byggðir að þeir geta einungis færst á bilinu 0-180 gráður og þeir snúast ekki áfram og áfram heldur færast þeir á ákveðinn stað og halda sig þar.
 * [Tengill á kóðaskrá](https://github.com/d4nni/verksmidja_1/blob/master/Project5_MoodCue_code.ino)
 ### 5.7
 *
